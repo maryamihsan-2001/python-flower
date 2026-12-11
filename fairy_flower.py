@@ -1,4 +1,4 @@
-  """Fairy flower: a 3D render written with NumPy and Pillow only."""
+"""Fairy flower: a 3D render written with NumPy and Pillow only."""
 import numpy as np
 from PIL import Image, ImageDraw, ImageFilter
 
